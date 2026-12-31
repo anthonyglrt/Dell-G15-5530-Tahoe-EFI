@@ -1,0 +1,25 @@
+# macOS metadata
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# OpenCore logs & temporary files
+opencore-*.txt
+*.log
+
+# Private keys, certificates & personal backups
+*.key
+*.pem
+*.p12
+*.pfx
+*.cer
+*.esl
+.g15-signing/
+
+# Large upstream binaries / proprietary packages (download from official releases)
+*.pkg
+*.dmg
+*.tar.gz
+*.zip
